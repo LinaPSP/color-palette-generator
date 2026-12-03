@@ -1,3 +1,12 @@
+<p align="center">
+  <img src=".github/header.svg" alt="Paletas de color: paletas armónicas a partir de un color base"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Streamlit-app-4a4743?style=flat-square&labelColor=1d1c1a&logo=streamlit&logoColor=fbf9f4" alt="Streamlit"/>
+  <img src="https://img.shields.io/badge/Python-3.12-4a4743?style=flat-square&labelColor=1d1c1a&logo=python&logoColor=fbf9f4" alt="Python"/>
+</p>
+
 # 🎨 Generador de Paletas de Colores
 
 Aplicación web desarrollada con Python y Streamlit que genera paletas de colores armónicas a partir de un color base.
@@ -29,3 +38,7 @@ streamlit run app.py
 - Python 3.12
 - Streamlit
 - `colorsys` (biblioteca estándar)
+
+---
+
+<sub>Un trabajo de <b>Lina Paola Solórzano Prieto</b>, arquitecta · <a href="https://atmosferas.xyz">atmosferas.xyz</a> · <a href="https://github.com/LinaPSP">más trabajos</a></sub>
